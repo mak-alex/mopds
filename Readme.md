@@ -1,3 +1,15 @@
+**This project is retired.** The original documentation is kept below for reference. Active development of the home library and reader continues in Foliowake.
+
+[![Foliowake, your home ebook library](docs/foliowake-banner.webp)](https://mak-alex.github.io/foliowake/)
+
+Foliowake catalogs ebook folders and ZIP + INPX collections. It connects to existing OPDS catalogs and includes a reader for desktop, web, and Android. If you publish an OPDS feed for other devices, keep your OPDS server.
+
+[Foliowake on GitHub](https://github.com/mak-alex/foliowake) · [Downloads](https://github.com/mak-alex/foliowake/releases/latest)
+
+Развитие mOPDS завершено. Для домашней библиотеки и чтения используйте Foliowake.
+
+---
+
 # mOPDS API
 
 Free program for Linux operating systems, designed to quickly create an electronic OPDS-catalog books. OPDS (Open Publication Distribution System) catalog allows you to access Your library via the Internet from most devices for reading electronic books, tablets, smartphones, etc.
